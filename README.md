@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Emilio
 
-<!--
-**Ebeltran30/ebeltran30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at Georgia Tech with interests in robotics, machine learning, embedded systems, and computer vision.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Engineering student at Georgia Tech
+- Interested in robotics, AI, and autonomous systems
+- Building projects in Python, C++, Java, and MATLAB
+- Currently learning PyTorch, ROS 2, OpenCV, and CUDA
+
+## Technologies
+
+### Languages
+- Python
+- C++
+- Java
+- MATLAB
+
+### Tools & Frameworks
+- Git
+- GitHub
+- PyTorch
+- OpenCV
+- ROS 2
+
+## What You'll Find Here
+
+This GitHub is where I document my projects, experiments, and coursework as I continue developing my skills in software engineering, robotics, and machine learning.
+
+My goal is to build practical, well-documented projects that demonstrate my growth as an engineer and prepare me for a career in robotics, AI, or autonomous systems.
